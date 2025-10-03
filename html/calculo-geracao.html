@@ -37,16 +37,22 @@
             apresenta os maiores índices de radiação</p><br><br>
 
         <div>
-            <h3>Calcule sua geração de energia diária</h3>
+            <h3>Calcule sua geração de energia</h3>
+            <h4>Diária e mensal</h4>
 
+
+            <!-- exemplo de potência : 305W -->
             <label for="potencia">Digite a potência da sua placa</label><br>
             <input type="text" id="potencia"><br>
 
+            <!-- Radiação de tijucas 3.1 -->
             <label for="radiacaoRegiao">Digite a radiação solar da sua região</label><br>
             <input type="text" id="radiacaoRegiao"><br>
 
             <button onclick="principal()">Calcular</button>
-            <div id="resposta"></div>
+            <div id="resposta"></div><br>
+
+            <small>O cálculo não considera ganhos ou perdas</small>
 
         </div>
     </main>
